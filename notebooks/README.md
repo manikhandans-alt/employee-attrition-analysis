@@ -20,3 +20,6 @@ This project analyzes employee attrition using the IBM HR Employee Attrition dat
 
 ## Notebook
 notebooks/employee_analysis.ipynb
+
+## Project Status
+Employee Attrition Analysis completed successfully.
